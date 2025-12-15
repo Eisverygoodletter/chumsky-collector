@@ -1,0 +1,11 @@
+[package]
+name = "chumsky-collector"
+version = "0.1.0"
+edition = "2024"
+description = "An experiment with the chumsky library. Do not use for actual projects."
+authors = ["Eisverygoodletter"]
+
+[dependencies]
+chumsky = { version = "0.11.2", features=["extension"] }
+[build-dependencies]
+chumsky = { version = "0.11.2", features=["extension"] }
